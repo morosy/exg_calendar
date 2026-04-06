@@ -31,3 +31,7 @@ linux/flutter/
 
 # Logs
 *.log
+
+# user
+.prompt/
+.DS_Store
